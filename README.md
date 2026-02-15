@@ -93,13 +93,3 @@ audio_intelligence_pipeline/
 └── README.md              # Project overview and setup instructions
 ```
 
-## Future Enhancements
-- **Real-time Streaming**: Implement real-time audio processing instead of file uploads.
-- **Speaker Diarization**: Identify and separate different speakers in the audio.
-- **Customizable NLP Models**: Allow users to configure or fine-tune NLP models.
-- **User Interface**: Develop a simple web UI for easier interaction.
-- **Authentication and Authorization**: Secure API endpoints for production use.
-- **Scalability**: Optimize for large-scale deployments using message queues and distributed processing.
-
-## License
-This project is licensed under the MIT License - see the LICENSE file for details. (Note: A LICENSE file will be added later.)
