@@ -1,0 +1,15 @@
+openai
+openai-whisper
+pandas
+numpy
+scikit-learn
+chromadb
+fastapi
+uvicorn
+python-multipart
+pydantic
+torch
+transformers
+python-dotenv
+librosa
+soundfile
